@@ -1,6 +1,9 @@
 <h1>🏠 Home</h1>
 <a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">Home</a>
 
+<h1>📖 Backlog</h1>
+<a href="">Backlog</a>
+
 <h1>📘 Rules</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📜 Ground Rules</a></li>
