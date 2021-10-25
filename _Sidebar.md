@@ -1,7 +1,9 @@
-<h1>Home</h1>
-<a href="">Home</a>
+<h1>🏠 Home</h1>
+<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">Home</a>
 
-<h1>Rules</h1>
+<h1>📘 Rules</h1>
 <ul>
-  <li><a href=""></a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">Ground Rules</a></li>
+  <li><a href="">Branch & PR Rules</a></li>
+  <li><a href="">Coding Conventions</a></li>
 <ul>
