@@ -1,6 +1,8 @@
 <h1>🏠 Home</h1>
 <a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">Home</a>
 
+<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/References">References</a>
+
 <h1>📖 Backlog</h1>
 <a href="">Backlog</a>
 
