@@ -2,8 +2,9 @@ Welcome to the web30-handsome-service wiki!
 
 ## 🧑‍💻 참여자
 |J008|J050|J089|J176|
-|-|-|-|-|
-|권구상|김재현|박세환|장민준|
+|:-:|:-:|:-:|:-:|
+|<img src="https://github.com/rnjsrntkd95.png" width="150px">|<img src="https://github.com/jaehyeon48.png" width="150px">|<img src="https://github.com/nawhes.png" width="150px">|<img src="https://github.com/SYN0P.png" width="150px">|
+||[김재현](jaehyeon48)|[박세환](nawhes)|[장민준](SYN0P)|
 
 ## 📅 데일리 스크럼
 |주차|일|월|화|수|목|금|토|주간 회의|주간 회고|피어 세션|멘토님과의 만남|
