@@ -6,11 +6,42 @@
   <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📜 Ground Rules</a></li>
   <li><a href="">📃 Branch & PR Rules</a></li>
   <li><a href="">📄 Coding Conventions</a></li>
-<ul>
+</ul>
 
 <h1>📅 Progress</h1>
+
 <details>
-  1주차 Progress
+  <summary>1주차 Progress</summary>
+  <ul>
+    <li><a href=""></a></li>
+  </ul>
+</details>
+<details>
+  <summary>2주차 Progress</summary>
+  <ul>
+    <li><a href=""></a></li>
+  </ul>
+</details>
+<details>
+  <summary>3주차 Progress</summary>
+  <ul>
+    <li><a href=""></a></li>
+  </ul>
+</details>
+<details>
+  <summary>4주차 Progress</summary>
+  <ul>
+    <li><a href=""></a></li>
+  </ul>
+</details>
+<details>
+  <summary>5주차 Progress</summary>
+  <ul>
+    <li><a href=""></a></li>
+  </ul>
+</details>
+<details>
+  <summary>6주차 Progress</summary>
   <ul>
     <li><a href=""></a></li>
   </ul>
