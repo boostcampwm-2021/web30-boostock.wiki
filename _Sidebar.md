@@ -3,7 +3,15 @@
 
 <h1>📘 Rules</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">Ground Rules</a></li>
-  <li><a href="">Branch & PR Rules</a></li>
-  <li><a href="">Coding Conventions</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📜 Ground Rules</a></li>
+  <li><a href="">📃 Branch & PR Rules</a></li>
+  <li><a href="">📄 Coding Conventions</a></li>
 <ul>
+
+<h1>📅 Progress</h1>
+<details>
+  1주차 Progress
+  <ul>
+    <li><a href=""></a></li>
+  </ul>
+</details>
