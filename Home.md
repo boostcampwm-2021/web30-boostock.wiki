@@ -1,9 +1,9 @@
-Welcome to the web30-hansome-service wiki!
+Welcome to the web30-handsome-service wiki!
 
 ## 🧑‍💻 참여자
 |J008|J050|J089|J176|
 |-|-|-|-|
-|권구상|김재현|박세환|장민준|
+|권구상|김재현|박세환(@nawhes)|장민준|
 
 ## 📅 데일리 스크럼
 |주차|일|월|화|수|목|금|토|주간 회의|주간 회고|피어 세션|멘토님과의 만남|
