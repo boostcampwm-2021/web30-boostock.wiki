@@ -19,6 +19,7 @@
   <summary>1주차 Progress</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/10-26-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/26(화) 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/10-26-(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%95%BD">10/26*화) 멘토링</a></li>
   </ul>
 </details>
 <details>
