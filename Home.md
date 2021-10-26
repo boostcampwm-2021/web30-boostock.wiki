@@ -22,7 +22,7 @@ Welcome to the web30-handsome-service wiki!
 [Branch & PR Rules]()
 
 ## 📖 Backlog
-[백로그]()
+[백로그](https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk/edit#gid=0)
 
 ## 🔗 References
 
