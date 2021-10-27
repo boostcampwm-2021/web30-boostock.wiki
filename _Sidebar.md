@@ -13,6 +13,9 @@
   <li><a href="">📄 Coding Conventions</a></li>
 </ul>
 
+<h1>🖥️ Wireframe</h1>
+<a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">와이어프레임</a>
+
 <h1>📅 Progress</h1>
 
 <details>
