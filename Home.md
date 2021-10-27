@@ -1,4 +1,4 @@
-Welcome to the web30-handsome-service wiki!
+주식 거래 플랫폼
 
 ## 🧑‍💻 참여자
 |J008|J050|J089|J176|
