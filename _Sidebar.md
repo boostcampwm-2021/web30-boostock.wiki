@@ -3,15 +3,15 @@
 
 <a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/References">References</a>
 
-<h1>📖 Backlog</h1>
-<a href="">Backlog</a>
-
 <h1>📘 Rules</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📜 Ground Rules</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Branch-&-PR-Rules">📃 Branch & PR Rules</a></li>
   <li><a href="">📄 Coding Conventions</a></li>
 </ul>
+
+<h1>📖 Backlog</h1>
+<a href="https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk">Backlog</a>
 
 <h1>🖥️ Wireframe</h1>
 <a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">와이어프레임</a>
