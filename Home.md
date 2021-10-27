@@ -24,6 +24,9 @@ Welcome to the web30-handsome-service wiki!
 ## 📖 Backlog
 [백로그](https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk/edit#gid=0)
 
+## 🖥️ Wireframe
+[와이어프레임](https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268)
+
 ## 🔗 References
 
 [References](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/References)
