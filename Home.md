@@ -17,16 +17,15 @@
 |**6**|28|[29]()|[30]()|[1]()|[2]()|[3]()|끝!|[📚]()|[🤔]()|[👏]()|[👨‍💻]()|
 
 ## 📘 Rules
-[Ground Rules](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/Ground-Rules)
+[📜 Ground Rules](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/Ground-Rules)<br/>
+[📃 Branch & PR Rules](https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Branch-&-PR-Rules)<br/>
+[📄 Coding Conventions](https://github.com/boostcampwm-2021/web30-boostock/wiki/)<br/>
 
-[Branch & PR Rules]()
-
-## 📖 Backlog
-[백로그](https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk/edit#gid=0)
-
-## 🖥️ Wireframe
-[와이어프레임](https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268)
+## 💬 Project Planning
+[📖 백로그](https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk/edit#gid=0)<br/>
+[🖥️ 와이어프레임](https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268)<br/>
+[⚙️ 시스템 아키텍쳐](https://miro.com/app/board/o9J_lnES94I=/)<br/>
 
 ## 🔗 References
 
-[References](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/References)
+[🔗 References](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/References)
