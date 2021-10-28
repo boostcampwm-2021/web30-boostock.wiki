@@ -27,9 +27,9 @@
 [📄 Coding Conventions]()<br/>
 
 ## 💬 Project Planning
-[📖 백로그](https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk/edit#gid=0)<br/>
-[🖥️ 와이어프레임](https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268)<br/>
-[⚙️ 시스템 아키텍쳐](https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136)<br/>
+[📖 Backlog](https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk/edit#gid=0)<br/>
+[🖥️ Wireframe](https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268)<br/>
+[⚙️ Architecture](https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136)<br/>
 
 ## 🔗 References
 [🔗 References](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/References)<br/>
