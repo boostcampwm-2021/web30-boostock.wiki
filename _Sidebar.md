@@ -1,17 +1,17 @@
 <h1>🏠 Home</h1>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">Home</a>
+<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">🏠 Home</a>
 
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/References">References</a>
+<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/References">🔗 References</a>
 
 <h1>📘 Rules</h1>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📜 Ground Rules</a><br/>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Branch-&-PR-Rules">📃 Branch & PR Rules</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📄 Ground Rules</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Branch-&-PR-Rules">📄 Branch & PR Rules</a><br/>
 <a href="">📄 Coding Conventions</a><br/>
 
 <h1>💬 Project Planning</h1>
-📖<a href="https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk">Backlog</a><br/>
-🖥️<a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">와이어프레임</a><br/>
-⚙️<a href="https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136">시스템 아키텍쳐</a><br/>
+<a href="https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk">📖 Backlog</a><br/>
+<a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">🖥️ 와이어프레임</a><br/>
+<a href="https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136">⚙️ 시스템 아키텍쳐</a><br/>
 
 <h1>📅 Progress</h1>
 
