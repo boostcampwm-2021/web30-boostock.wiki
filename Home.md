@@ -16,6 +16,9 @@
 |**5**|21|[22]()|[23]()|[24]()|[25]()|[26]()|27|[📚]()|[🤔]()|[👏]()|[👨‍💻]()|
 |**6**|28|[29]()|[30]()|[1]()|[2]()|[3]()|끝!|[📚]()|[🤔]()|[👏]()|[👨‍💻]()|
 
+## ⌨️ 기술 스택
+<img src="https://img.shields.io/badge/-React-1f2229?style=flat&logo=React">&nbsp;<img src="https://img.shields.io/badge/-TypeScript-1f2229?style=flat&logo=TypeScript">&nbsp;<img src="https://img.shields.io/badge/-Express-90c541?style=flat&logo=Node.js">&nbsp;<img src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat&logo=ESLint">&nbsp;<img src="https://img.shields.io/badge/-Prettier-1b2b34?style=flat&logo=Prettier">&nbsp;<img src="https://img.shields.io/badge/-Jest-99424f?style=flat&logo=Jest">&nbsp;<img src="https://img.shields.io/badge/-Ncloud-00e064?style=flat">
+
 ## 📘 Rules
 [📄 Ground Rules](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/Ground-Rules)<br/>
 [📄 Branch & PR Rules](https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Branch-&-PR-Rules)<br/>
