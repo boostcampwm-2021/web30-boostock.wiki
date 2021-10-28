@@ -9,7 +9,7 @@
 ## 📅 데일리 스크럼
 |주차|일|월|화|수|목|금|토|주간 회의|주간 회고|피어 세션|멘토님과의 만남|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**1**|24|[25]()|[26](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10-26-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[27](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[28]()|[29]()|30|[📚]()|[🤔]()|[👏]()|[👨‍💻](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10-26-(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%95%BD)|
+|**1**|24|[25]()|[26](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10-26-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[27](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[28](https://github.com/boostcampwm-2021/web30-boostock/wiki/10.28(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[29]()|30|[📚]()|[🤔]()|[👏]()|[👨‍💻](https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10-26-(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%95%BD)|
 |**2**|31|[1]()|[2]()|[3]()|[4]()|[5]()|6|[📚]()|[🤔]()|[👏]()|[👨‍💻]()|
 |**3**|7|[8]()|[9]()|[10]()|[11]()|[12]()|13|[📚]()|[🤔]()|[👏]()|[👨‍💻]()|
 |**4**|14|[15]()|[16]()|[17]()|[18]()|[19]()|20|[📚]()|[🤔]()|[👏]()|[👨‍💻]()|
