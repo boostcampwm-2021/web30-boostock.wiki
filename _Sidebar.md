@@ -10,8 +10,8 @@
 
 <h1>💬 Project Planning</h1>
 <a href="https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk">📖 Backlog</a><br/>
-<a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">🖥️ 와이어프레임</a><br/>
-<a href="https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136">⚙️ 시스템 아키텍쳐</a><br/>
+<a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">🖥️ Wireframe</a><br/>
+<a href="https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136">⚙️ Architecture</a><br/>
 
 <h1>📅 Progress</h1>
 
