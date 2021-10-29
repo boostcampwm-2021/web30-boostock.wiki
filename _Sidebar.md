@@ -1,6 +1,5 @@
 <h1>🏠 Home</h1>
 <a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">🏠 Home</a><br/>
-<a href="https://docs.google.com/spreadsheets/d/1jCG-ec2PDHiB4dCOcsUGxLEM6xNVrP4FLP5AaQfckwo/edit#gid=0">⭐ Review</a><br/>
 <a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/References">🔗 References</a><br/>
 
 <h1>📘 Rules</h1>
@@ -25,6 +24,7 @@
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.28(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/28(목) 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.28(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/28(목) 회의록</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.29(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/29(금) 데일리 스크럼</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/1jCG-ec2PDHiB4dCOcsUGxLEM6xNVrP4FLP5AaQfckwo/edit#gid=0">1주차 회고</a><br/></li>
   </ul>
 </details>
 <details>
