@@ -1,3 +1,10 @@
 ## 프로젝트 아이템 관련
 https://zuminternet.github.io/zum-front-investing-clone/
 - 프로젝트 구조와 개발에 사용된 기술에 대한 정보
+
+## 네트워크 트래픽
+https://kim-dragon.tistory.com/99
+- 트래픽, 대역폭을 계산하는 예시
+
+https://d2.naver.com/helloworld/6070967
+- 네이버 메인페이지의 트래픽 분산 방식
