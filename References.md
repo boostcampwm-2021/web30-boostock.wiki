@@ -8,3 +8,7 @@ https://kim-dragon.tistory.com/99
 
 https://d2.naver.com/helloworld/6070967
 - 네이버 메인페이지의 트래픽 분산 방식
+
+## 프로젝트 구조 설계
+https://github.com/santiq/bulletproof-nodejs
+- 백엔드 구조 설계
