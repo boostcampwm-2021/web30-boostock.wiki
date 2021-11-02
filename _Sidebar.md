@@ -1,11 +1,11 @@
 <h1>🏠 Home</h1>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki">🏠 Home</a><br/>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/References">🔗 References</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki">🏠 Home</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/References">🔗 References</a><br/>
 
 <h1>📘 Rules</h1>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Ground-Rules">📄 Ground Rules</a><br/>
-<a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/Branch-&-PR-Rules">📄 Branch & PR Rules</a><br/>
-<a href="">📄 Coding Conventions</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/Ground-Rules">📄 Ground Rules</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/Branch-&-PR-Rules">📄 Branch & PR Rules</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/CodingConvention">📄 Coding Conventions</a><br/>
 
 <h1>💬 Project Planning</h1>
 <a href="https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk">📖 Backlog</a><br/>
@@ -18,9 +18,9 @@
 <details>
   <summary>1주차 Progress</summary>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/10-26-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/26(화) 데일리 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/web30-hansome-service/wiki/10-26-(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%95%BD">10/26(화) 멘토링</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/web30-handsome-service/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/27(수) 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10-26-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/26(화) 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10-26-(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%95%BD">10/26(화) 멘토링</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/27(수) 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.28(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/28(목) 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.28(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/28(목) 회의록</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/10.29(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10/29(금) 데일리 스크럼</a></li>
