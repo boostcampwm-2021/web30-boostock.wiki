@@ -1,5 +1,5 @@
 ## 주문 API
-- POST는 ``form-data``, 그 외의 메소드는 ``querystring``
+- GET 메소드는 ``querystring``, 그 외의 메소드는``x-www-form-urlencoded``
 
 ### 주문 목록 ``/api/order`` ``GET``
 #### 파라메터
