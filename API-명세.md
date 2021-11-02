@@ -1,4 +1,3 @@
-# API 명세 
 ## 주문 API
 - POST는 ``form-data``, 그 외의 메소드는 ``querystring``
 
