@@ -15,5 +15,8 @@ https://github.com/santiq/bulletproof-nodejs
 
 ## 데이버테이스
 https://nesoy.github.io/articles/2019-05/Database-Transaction-isolation<br/>
-https://transferhwang.tistory.com/513
-- 트랜젝션 격리 수준 (Isolation Level)
+https://ssup2.github.io/theory_analysis/DB_Isolation_Level/<br/>
+- 트랜젝션의 Isolation Level
+
+https://skasha.tistory.com/51<br/>
+- 트랜젝션의 Lock
