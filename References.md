@@ -12,3 +12,8 @@ https://d2.naver.com/helloworld/6070967
 ## 프로젝트 구조 설계
 https://github.com/santiq/bulletproof-nodejs
 - 백엔드 구조 설계
+
+## 데이버테이스
+https://nesoy.github.io/articles/2019-05/Database-Transaction-isolation<br/>
+https://transferhwang.tistory.com/513
+- 트랜젝션 격리 수준 (Isolation Level)
