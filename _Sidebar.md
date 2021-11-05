@@ -34,6 +34,7 @@
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/11.01(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11.03(월) 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/11.02(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11.02(화) 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/11.03(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11.03(수) 데일리 스크럼</a></li>    <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/11.04(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11.04(목) 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">2주차 스프린트 계획</a></li>
   </ul>
 </details>
 <details>
