@@ -13,10 +13,13 @@ https://d2.naver.com/helloworld/6070967
 https://github.com/santiq/bulletproof-nodejs
 - 백엔드 구조 설계
 
-## 데이버테이스
+## 데이터베이스
 https://nesoy.github.io/articles/2019-05/Database-Transaction-isolation<br/>
 https://ssup2.github.io/theory_analysis/DB_Isolation_Level/<br/>
 - 트랜젝션의 Isolation Level
 
 https://skasha.tistory.com/51<br/>
 - 트랜젝션의 Lock
+
+## 검색기능 한글검색
+https://taegon.kim/archives/9919
