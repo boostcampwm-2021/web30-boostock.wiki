@@ -21,6 +21,9 @@ https://ssup2.github.io/theory_analysis/DB_Isolation_Level/<br/>
 https://skasha.tistory.com/51<br/>
 - 트랜젝션의 Lock
 
+https://typeorm.delightful.studio/index.html
+- typeorm 설정들
+
 ## 검색기능 한글검색
 https://taegon.kim/archives/9919
 
