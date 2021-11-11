@@ -55,7 +55,9 @@
   - 예 (prefix_table_event)
     - trg_user_update
 
-
+#### mongodb
+##### 공통
+  - camelCase
 
 #### reference
 
