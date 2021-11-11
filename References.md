@@ -23,3 +23,6 @@ https://skasha.tistory.com/51<br/>
 
 ## 검색기능 한글검색
 https://taegon.kim/archives/9919
+
+## 커스텀 에러 에러핸들링
+https://ko.javascript.info/custom-errors
