@@ -1,6 +1,5 @@
 <h1>🏠 Home</h1>
 <a href="https://github.com/boostcampwm-2021/web30-boostock/wiki">🏠 Home</a><br/>
-<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/References">🔗 References</a><br/>
 
 <h1>📘 Rules</h1>
 <a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/Ground-Rules">📄 Ground Rules</a><br/>
