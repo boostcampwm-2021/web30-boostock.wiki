@@ -10,9 +10,9 @@
 <h1>💬 Project Planning</h1>
 <a href="https://docs.google.com/spreadsheets/d/1A88FveAieMR75ogdRdZTzoVXXzJbeHkM-m7dv7uNmKk">📖 Backlog</a><br/>
 <a href="https://miro.com/app/board/o9J_ln2R7o4=/?invite_link_id=436446773268">🖥️ Wireframe</a><br/>
-<a href="https://miro.com/app/board/o9J_lnES94I=/?invite_link_id=289089674136">⚙️ (구) Architecture</a><br/>
 <a href="https://miro.com/app/board/o9J_lkzco2I=/?invite_link_id=441116291442">⚙️ Architecture 및 시나리오 흐름</a><br/>
 <a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/ER-Diagram">📋 ER-Diagram</a><br/>
+<a href="https://github.com/boostcampwm-2021/web30-boostock/wiki/API-%EB%AC%B8%EC%84%9C">📋 API 문서</a><br/>
 
 <h1>📅 Progress</h1>
 
