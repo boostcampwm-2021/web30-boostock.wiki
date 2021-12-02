@@ -20,6 +20,7 @@
 |**5**|21|[22](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.22(%EC%9B%94)-5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[23](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.23(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[24](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.24(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[25](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.25(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[26](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.26(%EA%B8%88)-5%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-&-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)|27|
 |**6**|28|[29](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.29(%EC%9B%94)-6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[30](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.30(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|[1](https://github.com/boostcampwm-2021/web30-boostock/wiki/12.01(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2](https://github.com/boostcampwm-2021/web30-boostock/wiki/12.02(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|3|끝!|
 
+## 📄 TechTalk
 
 ## 📘 Rules
 [📄 Ground Rules](https://github.com/boostcampwm-2021/web30-boostock/wiki/Ground-Rules)<br/>
