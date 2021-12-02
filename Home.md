@@ -1,7 +1,15 @@
 당신을 위한 주식 거래 플랫폼 - **boostock**
 
 ## ⌨️ 기술 스택
-<img src="https://img.shields.io/badge/-React-1f2229?style=flat&logo=React">&nbsp;<img src="https://img.shields.io/badge/-TypeScript-1f2229?style=flat&logo=TypeScript">&nbsp;<img src="https://img.shields.io/badge/-Express-90c541?style=flat&logo=Node.js">&nbsp;<img src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat&logo=ESLint">&nbsp;<img src="https://img.shields.io/badge/-Prettier-1b2b34?style=flat&logo=Prettier">&nbsp;<img src="https://img.shields.io/badge/-Jest-99424f?style=flat&logo=Jest">&nbsp;<img src="https://img.shields.io/badge/-Ncloud-00e064?style=flat">
+<img width=80px height=25px src="https://img.shields.io/badge/-React-1f2229?style=flat&logo=React">&nbsp;
+<img width=100px height=25px src="https://img.shields.io/badge/-TypeScript-1f2229?style=flat&logo=TypeScript">&nbsp;
+<img width=80px height=25px src="https://img.shields.io/badge/-Express-90c541?style=flat&logo=Node.js">&nbsp;
+<img width=80px height=25px src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat&logo=ESLint">&nbsp;
+<img width=80px height=25px src="https://img.shields.io/badge/-Prettier-1b2b34?style=flat&logo=Prettier">&nbsp;
+<img width=60px height=25px src="https://img.shields.io/badge/-Jest-99424f?style=flat&logo=Jest">&nbsp;
+<img width=60px height=25px src="https://img.shields.io/badge/-Ncloud-00e064?style=flat">&nbsp;
+<img width=80px height=25px src="https://img.shields.io/badge/-MySQL-105382?style=flat&logo=MySQL">&nbsp;
+<img width=100px height=25px src="https://img.shields.io/badge/-MongoDB-109a82?style=flat&logo=MongoDB">&nbsp;
 
 
 ## 🧑‍💻 참여자
