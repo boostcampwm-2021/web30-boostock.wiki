@@ -29,7 +29,8 @@
 |**6**|28|[29](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.29(%EC%9B%94)-6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[30](https://github.com/boostcampwm-2021/web30-boostock/wiki/11.30(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|[1](https://github.com/boostcampwm-2021/web30-boostock/wiki/12.01(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2](https://github.com/boostcampwm-2021/web30-boostock/wiki/12.02(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|3|끝!|
 
 ## 📄 TechTalk
-
+[우리의 프로젝트는 왜 이렇게 설계되었나요?](https://github.com/boostcampwm-2021/web30-boostock/wiki/%EC%9A%B0%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%8A%94-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%84%A4%EA%B3%84%EB%90%98%EC%97%88%EB%82%98%EC%9A%94%3F)
+[ENUM 적용 트러블슈팅](https://github.com/boostcampwm-2021/web30-boostock/wiki/ENUM-%EC%A0%81%EC%9A%A9-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
 ## 📘 Rules
 [📄 Ground Rules](https://github.com/boostcampwm-2021/web30-boostock/wiki/Ground-Rules)<br/>
 [📄 Branch & PR Rules](https://github.com/boostcampwm-2021/web30-boostock/wiki/Branch-&-PR-Rules)<br/>
