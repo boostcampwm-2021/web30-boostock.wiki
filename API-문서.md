@@ -5,12 +5,12 @@ response status
 https://developer.mozilla.org/ko/docs/Web/HTTP/Status
 
 accept: application/json
+
 content-type: application/json
 
 
 ### 에러처리
 ```json=
-status: 400 
 { message: "Something wrong" }
 ```
 
