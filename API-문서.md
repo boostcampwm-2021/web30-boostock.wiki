@@ -268,5 +268,7 @@ type은 1이 1분 로그, 1440은 1일 로그
 
 메모
 https://google.github.io/styleguide/jsoncstyleguide.xml
+
 https://www.ibm.com/docs/en/urbancode-build/6.1.2?topic=reference-rest-api-conventions
+
 https://github.com/omniti-labs/jsend
