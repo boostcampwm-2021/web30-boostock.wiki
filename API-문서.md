@@ -21,7 +21,7 @@ content-type: application/json
 ## /api/auth/github/signin
 ### post
 #### parameter
-```json
+```json=
 { code: string }
 ```
 #### responses
