@@ -30,7 +30,9 @@
 
 ## 📄 TechTalk
 [우리의 프로젝트는 왜 이렇게 설계되었나요?](https://github.com/boostcampwm-2021/web30-boostock/wiki/%EC%9A%B0%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%8A%94-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%84%A4%EA%B3%84%EB%90%98%EC%97%88%EB%82%98%EC%9A%94%3F)
+
 [ENUM 적용 트러블슈팅](https://github.com/boostcampwm-2021/web30-boostock/wiki/ENUM-%EC%A0%81%EC%9A%A9-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
+
 ## 📘 Rules
 [📄 Ground Rules](https://github.com/boostcampwm-2021/web30-boostock/wiki/Ground-Rules)<br/>
 [📄 Branch & PR Rules](https://github.com/boostcampwm-2021/web30-boostock/wiki/Branch-&-PR-Rules)<br/>
