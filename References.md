@@ -2,6 +2,9 @@
 https://zuminternet.github.io/zum-front-investing-clone/
 - 프로젝트 구조와 개발에 사용된 기술에 대한 정보
 
+https://docs.google.com/spreadsheets/d/1qeZMtaCO0xYOvxKQGsbBQwckR1x1Pr8u4hdn7L92_PI/edit#gid=646464885
+- 빗썸 거래횟수 자료 [출처](https://www.coindeskkorea.com/news/articleView.html?idxno=75613)
+
 ## 네트워크 트래픽
 https://kim-dragon.tistory.com/99
 - 트래픽, 대역폭을 계산하는 예시
